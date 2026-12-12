@@ -45,10 +45,12 @@ VSYS ─────────────────────────
 ```
 
 - **R13 es un pull-up de 1,5 kΩ en D+**: hace que el puerto se presente como
-  *device full-speed*. Para usarlo como **host hay que sacarla**: con R13 puesta
-  el host siempre ve una linea D+ en alto, no detecta conexion/desconexion
-  (hot-swap) y un mouse *low-speed* (que pone su pull-up en D-) queda en
-  conflicto. Es lo que dice la FAQ de la wiki, y el esquematico lo explica.
+  *device full-speed*. La FAQ de la wiki de Waveshare menciona que para usarlo
+  como **host** podria hacer falta sacarla: con R13 puesta el host siempre ve
+  D+ en alto, podria no detectar conexion/desconexion (hot-swap) y un mouse
+  *low-speed* (que pone su pull-up en D-) quedaria en conflicto.
+- **En nuestra prueba no fue necesario**: el prototipo anda con R13 puesta. Si
+  algun mouse no funciona, sacar R13 es lo primero a probar.
 - R10 (en D-, sin montar) es la opcion para device low-speed. Dejarla sin montar.
 - Los pull-down de 15 kΩ que necesita un host no estan en la placa: Pico-PIO-USB
   usa los pull-down internos del RP2350. La revision A4 ya no tiene el

@@ -6,7 +6,7 @@
    Waveshare y ver los reportes del mouse por el CDC del USB-C. Probar con
    varios mouse (incluido alguno low-speed) y ver si hace falta sacar R13.
 2. ~~**Esquematico.**~~ Hecho el 04-nov-2026: tira P1, R13 = pull-up de D+
-   (sacarla), VSYS = VBUS del USB-C y del USB-A sin proteccion. Ver
+   (Waveshare dice que podria hacer falta sacarla; en nuestra prueba no), VSYS = VBUS del USB-C y del USB-A sin proteccion. Ver
    [placa-rp2350-usb-a.md](placa-rp2350-usb-a.md).
 3. ~~**Elegir pines**~~ Propuesta: GPIO0-3 = pines 1-4, GPIO4/5 = botones,
    GPIO6 = pin 8 (en [placa-rp2350-usb-a.md](placa-rp2350-usb-a.md)). Falta

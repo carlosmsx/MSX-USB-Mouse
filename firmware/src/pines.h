@@ -15,7 +15,7 @@
 // LED RGB WS2812B de la placa
 #define PIN_LED         16
 
-// USB-A (host por PIO). D- es D+ + 1. Hay que sacar R13.
+// USB-A (host por PIO). D- es D+ + 1. R13 (pull-up de D+) queda puesta.
 #define PIN_USB_DP      12
 
 // Frecuencia del sistema: Pico-PIO-USB necesita un multiplo de 12 MHz.

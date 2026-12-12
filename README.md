@@ -23,7 +23,8 @@ mouse USB ──> USB-A (PIO-USB host, GP12/GP13) ──> RP2350 ──> puerto 
                                                      │        GPIO0-5 → pines 1-4, 6, 7 (open-drain)
                                                      └──────  GPIO6  ← pin 8 (strobe)
 
-Antes de usarla como host hay que sacar R13 (pull-up de 1,5 k en D+).
+Waveshare menciona que para usarla como host podria hacer falta sacar R13
+(pull-up de 1,5 k en D+). En nuestra prueba no fue necesario.
 ```
 
 1. El RP2350 hace de **host USB** en el conector USB-A usando
